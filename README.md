@@ -1,10 +1,10 @@
-# DynoType
+# TypeBoost
 
 A sleek real-time typing demo built using **HTML**, **CSS**, and **JavaScript**.
 
 ## ✨ Live Demo
 
-Try it out here 👉 [https://vanshjain2060.github.io/DynoType/](https://vanshjain2060.github.io/DynoType/)
+Try it out here 👉 https://paragdevda.github.io/TypeBoost/
 
 ## 🚀 Features
 
@@ -17,5 +17,5 @@ Try it out here 👉 [https://vanshjain2060.github.io/DynoType/](https://vanshja
 
 Clone the repo:
 ```bash
-git clone https://github.com/vanshjain2060/DynoType.git
-cd DynoType
+git clone https://github.com/ParagDevda/TypeBoost.git
+cd TypeBoost
