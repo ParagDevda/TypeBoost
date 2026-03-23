@@ -84,6 +84,7 @@ function calculateConsistency() {
 
 function gameOver() {
   clearInterval(window.timer);
+  window.startTime=0;
   addClass(document.getElementById("game"), "over");
   const wpm = getWpm();
   const accuracy = calculateAccuracy().toFixed(2);
@@ -179,6 +180,7 @@ game.addEventListener("keydown", (event) => {
       const currTime = new Date().getTime();
       const secPassed = Math.round((currTime - window.startTime) / 1000);
       const timeLeft = gameTime - secPassed;
+      console.log(window.startTime)
 
       if (timeLeft <= 0) {
         document.getElementById("info").innerHTML = timeLeft;
@@ -287,8 +289,11 @@ game.addEventListener("keydown", (event) => {
     words.style.marginTop = margin - 35 + "px";
   }
 });
-document.getElementById("refreshBtn").addEventListener("click", () => {
-  location.reload();
+document.getElementById("restartBtn").addEventListener("click", () => {
+  clearInterval(window.timer);
+  window.timer = null;
+  newGame();
+  // window.location.reload();
 });
 
 newGame();
